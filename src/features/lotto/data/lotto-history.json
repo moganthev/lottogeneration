@@ -2,16 +2,16 @@
   "metadata": {
     "kind": "historical",
     "firstDraw": 1,
-    "latestDraw": 1253,
-    "drawCount": 1253,
-    "latestDrawDate": "2026-12-05",
-    "lastUpdated": "2026-12-05T19:34:51.553Z",
-    "dataSha256": "05c35f89fd694f79df6c86029e5e70965ff964d6599f386f3a97a22d71958a40",
+    "latestDraw": 1254,
+    "drawCount": 1254,
+    "latestDrawDate": "2026-12-12",
+    "lastUpdated": "2026-12-13T03:22:13.754Z",
+    "dataSha256": "a0a9f725da5ea5896cdfc83827dc136eb27c71aff67f8d6a31dd4f6b0e68726e",
     "source": {
       "name": "동행복권 로또6/45 공개 추첨 결과",
-      "url": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchStrLtEpsd=1&srchEndLtEpsd=1253",
-      "retrievedAt": "2026-12-05T19:34:51.553Z",
-      "sha256": "1076341dd37c1ec5e2b4b330e77c7ad47e2204fcc71191eb62bb33165720ec2b"
+      "url": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchStrLtEpsd=1&srchEndLtEpsd=1254",
+      "retrievedAt": "2026-12-13T03:22:13.754Z",
+      "sha256": "2ae801fd3b4729639c55bce0fb899d3a8538f5c3bedeedc66db1fb9eafdf5c9e"
     }
   },
   "draws": [
@@ -7532,6 +7532,12 @@
       "drawDate": "2026-12-05",
       "numbers": [6, 12, 16, 20, 32, 41],
       "bonus": 18
+    },
+    {
+      "drawNo": 1254,
+      "drawDate": "2026-12-12",
+      "numbers": [24, 33, 36, 39, 41, 43],
+      "bonus": 23
     }
   ]
 }

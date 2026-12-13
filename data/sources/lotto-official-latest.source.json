@@ -1,12 +1,12 @@
 {
   "sourceName": "동행복권 로또6/45 공개 추첨 결과",
-  "sourceUrl": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchStrLtEpsd=1&srchEndLtEpsd=1253",
+  "sourceUrl": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchStrLtEpsd=1&srchEndLtEpsd=1254",
   "pageUrl": "https://www.dhlottery.co.kr/lt645/result",
-  "retrievedAt": "2026-12-05T19:34:51.553Z",
-  "originalResponseSha256": "1d5b50ab208a84cf960c206e78fddccf5e65d4b39f84aec2ff2385a02243b48b",
-  "confirmationUrl": "https://www.dhlottery.co.kr/lt645/selectPstLt645InfoNew.do?srchDir=center&srchLtEpsd=1253",
-  "confirmationResponseSha256": "cc4b0685999e9fe82a173abf850b320890ae843c3ac1a86af0e41046b17adbed",
-  "csvSha256": "1076341dd37c1ec5e2b4b330e77c7ad47e2204fcc71191eb62bb33165720ec2b",
-  "drawCount": 1253,
+  "retrievedAt": "2026-12-13T03:22:13.754Z",
+  "originalResponseSha256": "87e5cf1d253336b3333dcea41309b3f01dc0ada55e21745e20e421504a1005b2",
+  "confirmationUrl": "https://www.dhlottery.co.kr/lt645/selectPstLt645InfoNew.do?srchDir=center&srchLtEpsd=1254",
+  "confirmationResponseSha256": "2e62ae3e83caeaabcf1c5dbe5a12b4a6c70749b80382fc39112ef3c18792d3f7",
+  "csvSha256": "2ae801fd3b4729639c55bce0fb899d3a8538f5c3bedeedc66db1fb9eafdf5c9e",
+  "drawCount": 1254,
   "usage": "Public factual draw numbers and dates only; no site text, images, logos, prize tables or software copied."
 }
